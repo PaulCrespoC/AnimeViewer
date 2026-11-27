@@ -1,0 +1,10 @@
+<resources>
+
+    <style name="Theme.AnimeViewer" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">#07070A</item>
+        <item name="android:colorBackground">#07070A</item>
+        <item name="android:navigationBarColor">#07070A</item>
+        <item name="android:statusBarColor">#07070A</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

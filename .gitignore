@@ -1,0 +1,38 @@
+# Gradle / build
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# IDE
+*.iml
+.idea/
+.vscode/
+
+# Local config
+local.properties
+
+# Secretos de firma (NUNCA subir)
+keystore.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+signing/
+
+# Artefactos
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+release/
+
+# Otros
+.DS_Store
+*.log
+.env
+.env.*
+google-services.json
